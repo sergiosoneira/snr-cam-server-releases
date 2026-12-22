@@ -4,7 +4,7 @@
 
 ## Español
 
-[Descargas](https://snr-cam.snr-cam.workers.dev/downloads) · [Servidor Android](https://snr-cam.snr-cam.workers.dev/manual/server/android) · [Servidor Windows](https://snr-cam.snr-cam.workers.dev/manual/server/windows)
+[Descargas](https://snrcam.com/downloads) · [Servidor Android](https://snrcam.com/manual/server/android) · [Servidor Windows](https://snrcam.com/manual/server/windows)
 
 Desde la versión 1.99, SNR Cam incluye el servidor Android. Abre **Cámaras → Servidores** y selecciona las cámaras que quieres ofrecer. Para instalar desde GitHub, elige el APK ARM64 o ARMv7 según la arquitectura de Android. Si instalaste desde Google Play, actualiza desde allí para evitar problemas de firma.
 
@@ -12,7 +12,7 @@ En Windows x64 elige el instalador de servicio o la interfaz gráfica de prueba.
 
 ## Galego
 
-[Descargas](https://snr-cam.snr-cam.workers.dev/gl/downloads) · [Servidor Android](https://snr-cam.snr-cam.workers.dev/gl/manual/server/android) · [Servidor Windows](https://snr-cam.snr-cam.workers.dev/gl/manual/server/windows)
+[Descargas](https://snrcam.com/gl/downloads) · [Servidor Android](https://snrcam.com/gl/manual/server/android) · [Servidor Windows](https://snrcam.com/gl/manual/server/windows)
 
 Desde a versión 1.99, SNR Cam inclúe o servidor para Android. Abre **Cámaras → Servidores** e escolle as cámaras que queiras ofrecer. Se instalas a aplicación desde GitHub, escolle o APK ARM64 ou ARMv7 segundo a arquitectura de Android. Se a instalaches desde Google Play, actualízaa por esa mesma vía para evitar problemas coa sinatura.
 
@@ -20,10 +20,10 @@ En Windows x64 podes escoller entre o instalador do servizo e a interface gráfi
 
 ## English
 
-[Downloads](https://snr-cam.snr-cam.workers.dev/en/downloads) · [Android server](https://snr-cam.snr-cam.workers.dev/en/manual/server/android) · [Windows server](https://snr-cam.snr-cam.workers.dev/en/manual/server/windows)
+[Downloads](https://snrcam.com/en/downloads) · [Android server](https://snrcam.com/en/manual/server/android) · [Windows server](https://snrcam.com/en/manual/server/windows)
 
 SNR Cam 1.99 includes the Android server. Open **Cameras → Servers** and choose the cameras you want to make available. For direct installation, choose the ARM64 or ARMv7 APK for your Android system. If you installed from Google Play, update through Play to avoid signature conflicts.
 
 On Windows x64, choose the service installer or the graphical preview. Automatic service startup requires a Windows password and service logon rights. You can also start the server in the console. The Windows executables are unsigned. Check the SHA-256 before installation.
 
-Support · snrcam.soporte@gmail.com
+Support · soporte@snrcam.com
